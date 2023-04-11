@@ -1,0 +1,3 @@
+Welcome to the tl1_tp3_2023-maurijs wiki!
+6)Una wiki es un sitio web colaborativo que permite a los usuarios crear y editar contenido de forma colaborativa. En una wiki, cualquier persona puede agregar, eliminar o modificar contenido de una página web, lo que la convierte en una herramienta muy útil para la creación y el intercambio de información. Las wikis suelen utilizarse para la documentación de proyectos, la creación de guías de usuario, la colaboración en línea y el trabajo en equipo.
+7)
