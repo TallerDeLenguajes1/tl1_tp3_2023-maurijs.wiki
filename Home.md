@@ -1,3 +1,7 @@
-Welcome to the tl1_tp3_2023-maurijs wiki!
+Welcome to the tl1_tp3_2023-maurijs wiki!  
 6)Una wiki es un sitio web colaborativo que permite a los usuarios crear y editar contenido de forma colaborativa. En una wiki, cualquier persona puede agregar, eliminar o modificar contenido de una página web, lo que la convierte en una herramienta muy útil para la creación y el intercambio de información. Las wikis suelen utilizarse para la documentación de proyectos, la creación de guías de usuario, la colaboración en línea y el trabajo en equipo.
-7)
+7)La memoria estática se refiere a la asignación de memoria en tiempo de compilación y la ubicación de esa memoria se mantiene fija durante la ejecución del programa. Esto significa que la cantidad de memoria asignada a una variable estática se fija antes de que se ejecute el programa y no se puede cambiar dinámicamente durante la ejecución del programa. Las variables estáticas tienen un tiempo de vida que dura durante toda la ejecución del programa.
+
+La memoria dinámica se refiere a la asignación de memoria en tiempo de ejecución y se puede cambiar dinámicamente durante la ejecución del programa. En otras palabras, el programa puede solicitar más memoria dinámica según sea necesario durante la ejecución del programa. La memoria dinámica se asigna en el montón (heap) y se puede liberar cuando ya no se necesita mediante la función free().
+
+En términos generales, la memoria estática se utiliza cuando se sabe de antemano la cantidad de memoria que se necesita. Por otro lado, la memoria dinámica se utiliza cuando no se conoce de antemano la cantidad de memoria necesaria y cuando la cantidad de memoria necesaria puede variar en función de las entradas del usuario o de otras condiciones en tiempo de ejecución.
